@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T02:43:20.790146+00:00",
+  "fetched_at": "2026-12-07T01:44:41.191090+00:00",
   "symbols": [
     "VOO",
     "VGT",
@@ -17,12 +17,14 @@
     "VPU",
     "TLT",
     "ROBO",
-    "QTUM"
+    "QTUM",
+    "FNDX",
+    "VTV"
   ],
   "frequencies": [
     "w",
     "d"
   ],
-  "ok": 34,
+  "ok": 38,
   "failed": 0
 }
